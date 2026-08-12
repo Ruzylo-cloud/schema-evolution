@@ -1,4 +1,5 @@
 # schema-evolution
+![CI](https://github.com/FerrowAI/schema-evolution/actions/workflows/ci.yml/badge.svg)
 
 A versioned data migrator. Register `{from, to, migrate}` transforms and
 walk any document — by its own `schemaVersion` field — forward to the
