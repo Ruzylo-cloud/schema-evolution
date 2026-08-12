@@ -1,1 +1,23 @@
-{"name":"schema-evolution","version":"1.0.0","main":"dist/index.js","types":"dist/index.d.ts","scripts":{"build":"tsc","test":"jest"},"keywords":["ferrow"],"license":"MIT"}
+{
+  "name": "schema-evolution",
+  "version": "2.0.0",
+  "description": "Versioned data migrator: register {from, to, migrate} transforms, walk any document to the latest schema version (or a target), support downgrade via revert(), batch helper, and gap/monotonicity validation at registration.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest"
+  },
+  "keywords": [
+    "schema",
+    "schema-migration",
+    "data-migration",
+    "versioning",
+    "typescript"
+  ],
+  "author": "Ruzylo-cloud",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
