@@ -1,4 +1,6 @@
 # schema-evolution
+
+Install: npm install @ferrow/schema-evolution
 > Versioned data migrator: register {from, to, migrate} transforms, walk any document to the latest schema version (or a target), support downgrade via revert(), batch helper, and gap/monotonicity validation at registration.
 
 A versioned data migrator. Register `{from, to, migrate}` transforms and walk any document — by its own `schemaVersion` field — forward to the latest version (or a specific target), with optional downgrade support

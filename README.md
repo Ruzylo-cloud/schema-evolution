@@ -15,7 +15,7 @@ the document's current version actually matches that transform's `from`.
 ## Install
 
 ```bash
-npm install schema-evolution
+npm install @ferrow/schema-evolution
 ```
 
 ## Quickstart
